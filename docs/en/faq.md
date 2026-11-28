@@ -26,7 +26,7 @@ Set the root's `localScale.x` to `-1`. Monsters face left by default.
 
 ## Can I recolour monsters or swap their parts?
 
-No. Each monster is one whole character drawn from its own concept art, so recolouring the whole sprite would also
+No. Each monster is one whole character pixelated from its own concept art, so recolouring the whole sprite would also
 recolour its eyes, teeth and weapon. To flash a monster when it is hit, tint its sprite renderers for a moment; see
 [Flashing a monster when it is hit](game.md#flashing-a-monster-when-it-is-hit).
 
@@ -37,8 +37,8 @@ the right frame.
 
 ## Does it work with URP?
 
-No URP package is needed; the monsters use the default sprite material and the Built-in render pipeline. URP has not
-been tested.
+Yes. The monsters use the default sprite material, which renders in both the Built-in pipeline and URP, including the
+2D renderer. No URP package is needed. HDRP is not supported.
 
 ## Can I use the art outside Unity?
 

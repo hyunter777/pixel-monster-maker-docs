@@ -20,7 +20,7 @@ All 100 have the same 5 motions (`idle`, `running`, `attack`, `damaged`, `death`
 ## Size classes
 
 Each monster has a size class: **Small** (6), **Medium** (82) or **Boss** (12). Monsters keep their real pixel size, so a
-boss is drawn larger than a goblin at the same pixels per unit.
+boss is larger than a goblin at the same pixels per unit.
 
 ## Every monster and its id
 

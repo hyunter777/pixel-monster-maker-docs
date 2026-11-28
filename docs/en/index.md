@@ -31,6 +31,7 @@ tells it when to spawn them.
 ## Tested environment
 
 - Unity **6000.0.47f1** or newer (Unity 6).
-- The Built-in render pipeline, uGUI and the 2D Sprite package. No URP package is required.
+- The Built-in render pipeline or URP (including the 2D renderer), uGUI and the 2D Sprite package. No URP package is
+  required. HDRP is not supported.
 - Pixel contract: 32 pixels per unit, Point filtering, no compression, no mipmaps, left-facing, bottom-centre foot
   pivot.
