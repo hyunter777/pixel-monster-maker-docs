@@ -1038,15 +1038,15 @@ while the game runs. Stop play mode first.</p>
 <h2 id="how-do-i-make-a-monster-face-right">How do I make a monster face right?<a class="headerlink" href="#how-do-i-make-a-monster-face-right" title="Permanent link">&para;</a></h2>
 <p>Set the root's <code>localScale.x</code> to <code>-1</code>. Monsters face left by default.</p>
 <h2 id="can-i-recolour-monsters-or-swap-their-parts">Can I recolour monsters or swap their parts?<a class="headerlink" href="#can-i-recolour-monsters-or-swap-their-parts" title="Permanent link">&para;</a></h2>
-<p>No. Each monster is one whole character drawn from its own concept art, so recolouring the whole sprite would also
+<p>No. Each monster is one whole character pixelated from its own concept art, so recolouring the whole sprite would also
 recolour its eyes, teeth and weapon. To flash a monster when it is hit, tint its sprite renderers for a moment; see
 <a href="../game/#flashing-a-monster-when-it-is-hit">Flashing a monster when it is hit</a>.</p>
 <h2 id="are-projectiles-or-effects-included">Are projectiles or effects included?<a class="headerlink" href="#are-projectiles-or-effects-included" title="Permanent link">&para;</a></h2>
 <p>No. The package is characters and motions only. Use the attack's <code>hit</code> event to spawn your own projectile or effect at
 the right frame.</p>
 <h2 id="does-it-work-with-urp">Does it work with URP?<a class="headerlink" href="#does-it-work-with-urp" title="Permanent link">&para;</a></h2>
-<p>No URP package is needed; the monsters use the default sprite material and the Built-in render pipeline. URP has not
-been tested.</p>
+<p>Yes. The monsters use the default sprite material, which renders in both the Built-in pipeline and URP, including the
+2D renderer. No URP package is needed. HDRP is not supported.</p>
 <h2 id="can-i-use-the-art-outside-unity">Can I use the art outside Unity?<a class="headerlink" href="#can-i-use-the-art-outside-unity" title="Permanent link">&para;</a></h2>
 <p>Yes. Every monster's sprite sheet is in the package, and the command line export writes sheets, numbered frame PNGs
 and GIFs. See <a href="../exporting/">Exporting and other engines</a>.</p>
