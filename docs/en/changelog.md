@@ -1,6 +1,6 @@
 # Changelog
 
-## 2.4.0 (2026-11)
+## 1.0.0 (2026-11)
 
 The first release as **Pixel Monster Maker**, the monster edition of Pixel Legion Maker.
 
