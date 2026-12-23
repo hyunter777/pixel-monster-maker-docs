@@ -8,7 +8,7 @@ the rows, the frame size, the foot position and the events.
 You do not have to export anything to get the art. Every monster's sheet is already in the package, in its own
 folder under `Assets/PixelMonsterStudio/Monsters/` (for example `Monsters/AbyssEel/`):
 
-- `<id>.png` and `<id>.json`: the frame sheet, all 5 motions.
+- `<id>.png` and `<id>.json`: the frame sheet, all its motions.
 - `<id>_full.png`: the full-size picture of the monster.
 
 ## Exporting from the editor

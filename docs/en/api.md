@@ -8,12 +8,13 @@ ScriptableObject that lists every monster: `Assets/PixelMonsterStudio/Generated/
 
 | Member | Description |
 |---|---|
-| `species` | `List<Species>`: all 100 monsters. |
+| `species` | `List<Species>`: all 108 monsters. |
 | `Find(string id)` | The species with that id, or `null`. |
 | `InCategory(string category)` | The species of one category, in display order. |
 | `Count(string category)` | How many species a category has. |
-| `Categories` | `"Humanoid", "Beast", "Insect", "Serpent", "Flying", "Blob", "Boss"`. |
-| `MotionNames` | `"idle", "running", "attack", "damaged", "death"`. |
+| `Categories` | `"Humanoid", "Action Humanoid", "Beast", "Insect", "Serpent", "Flying", "Blob", "Boss"`. |
+| `MotionNames` | `"idle", "running", "attack", "damaged", "death"`: every monster has these. |
+| `ExtraMotionNames` | `"walk", "attack2", "attack3", "guard", "taunt", "spawn"`: Action Humanoids only. |
 
 ### MonsterCatalog.Species
 
@@ -62,7 +63,7 @@ On every monster prefab. See [Events](game.md#events).
 |---|---|
 | `onHit`, `onEnd` | UnityEvents for the hit frame and the end of a one-shot motion. |
 | `Fired` | `event Action<string eventName, string stateName>` for every event. |
-| `returnToIdle` | Go back to idle after attack and damaged. |
+| `returnToIdle` | Go back to idle after every one-shot motion except death. |
 | `Hit`, `End` | The event names `"hit"` and `"end"`. |
 
 ## MonsterActionPlayer and MonsterActionLibrary

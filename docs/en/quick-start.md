@@ -10,16 +10,18 @@ After import, **Tools ▸ Pixel Monster Maker** holds three items:
 
 | Menu item | What it does |
 |---|---|
-| **Open Editor** | Opens the editor scene. Press **Play** to use it. |
+| **Open Editor** | Opens the editor window. There is no need to press Play. |
 | **Open Game Sample** | Opens the game sample scene. Press **Play** to try it. |
 | **Online Documentation** | Opens this manual. |
 
 ## 2. Look through the monsters
 
-Choose **Tools ▸ Pixel Monster Maker ▸ Open Editor** and press **Play**. The editor runs in the Game view.
+Choose **Tools ▸ Pixel Monster Maker ▸ Open Editor**. The editor opens in its own window: there is no need to press
+Play, and your open scene stays as it is.
 
 1. On the left, pick a category. On the right, click a monster in the grid.
-2. In the centre, click **Idle**, **Run**, **Attack**, **Hit** or **Death** to play a motion.
+2. In the centre, click **Idle**, **Run**, **Attack**, **Hit** or **Death** to play a motion. The 8 Action Humanoids
+   have a second row with 6 more.
 3. Use the search box to find a monster by name, and the star on a card to keep it in your favourites.
 
 See [The editor screen](editor.md) for every button.

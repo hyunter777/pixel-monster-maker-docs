@@ -1,6 +1,6 @@
 # Pixel Monster Maker
 
-English manual and public support resources for **Pixel Monster Maker**, 100 animated pixel-art monsters for
+English manual and public support resources for **Pixel Monster Maker**, 108 animated pixel-art monsters for
 Unity 6.
 
 - Documentation: https://hyunter777.github.io/pixel-monster-maker-docs/

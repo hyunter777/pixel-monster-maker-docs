@@ -33,9 +33,11 @@ Pixel Monster Maker is distributed on the Unity Asset Store, so its use is gover
   rotated parts was ported and reduced from it. It is the only third-party code in the package; the full license text
   is in the package's `Documentation/ThirdPartyNotices.md`.
 - **Monster art** was made for this package. The concept images were generated with AI (Google Gemini); every shipped
-  sprite was then made from them with the package's own pixelation, rigging and animation tools. No third-party art,
-  fonts or audio is included.
-- The editor screen uses the fonts installed with the operating system. No font files are included.
+  sprite was then made from them with the package's own pixelation, 3D and animation tools. Apart from the KayKit motions below, no
+  third-party art, fonts or audio is included.
+- **KayKit Character Animations** (1.1) by Kay Lousberg (<https://www.kaylousberg.com>), CC0. The motions of the 8 Action
+  Humanoids are based on it. No KayKit models, textures or animation files are included.
+- The editor window uses the Unity Editor's own font. No font files are included.
 
 This documentation site uses system fonts and ships no font files.
 

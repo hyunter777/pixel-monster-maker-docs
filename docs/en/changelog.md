@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.1.0 (2026-12)
+
+- **8 new monsters in a new category, Action Humanoid** (108 monsters in 8 categories): Oni Berserker, Werewolf Ravager,
+  Phantom Samurai, Deep-Sea Fishman, Treant Guardian, Dark Elf Blade, Pumpkin Knight and Plague Doctor. The other 100
+  monsters are unchanged.
+- **6 extra motions on the Action Humanoids:** walk, two more attacks, guard, taunt and spawn, after the 5 motions every
+  monster has. Their faces change with the motion.
+- **The editor is now a window that works without Play Mode.** It leaves your open scene alone, keeps its text size when
+  you resize it, and opens monsters you saved with 1.0.0.
+- **In code:** `MonsterCatalog.ExtraMotionNames`, and `Species.motions` or `HasMotion` tell which monsters have the extra
+  motions.
+- **Updating from 1.0.0:** see [the FAQ](faq.md#updating-from-100).
+
 ## 1.0.0 (2026-11)
 
 The first release as **Pixel Monster Maker**, the monster edition of Pixel Legion Maker.

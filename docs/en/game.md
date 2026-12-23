@@ -1,7 +1,7 @@
 # Using monsters in a game
 
 There are three ways to bring a monster into your game. They all give you the same monster: an Animator with the
-5 motions and a `MonsterEvents` component for the hit and end events.
+motions and a `MonsterEvents` component for the hit and end events.
 
 | Way | Good for |
 |---|---|
@@ -45,7 +45,7 @@ public class Spawner : MonoBehaviour
 - `MonsterBuilder.Create(catalog, id, parent)` creates a monster and plays `idle`. To remove it, destroy `Root`.
 - Assign the catalog in the Inspector. Ids are listed in [The monsters](monsters.md).
 - `catalog.Find(id)` looks a monster up, `catalog.InCategory("Boss")` lists one category and `catalog.species` lists
-  all 100. Random encounters only need a random index into one of these lists.
+  all 108. Random encounters only need a random index into one of these lists.
 
 ## Motions
 
@@ -57,17 +57,28 @@ public class Spawner : MonoBehaviour
 | `damaged` | 11 | once | |
 | `death` | 24 | once | |
 
+The 8 Action Humanoids also have these:
+
+| Motion | Frames | Plays | Event |
+|---|---|---|---|
+| `walk` | 24 | loop | |
+| `attack2` | 22 | once | `hit` at frame 8 |
+| `attack3` | 30 | once | `hit` at frame 14 |
+| `guard` | 24 | loop | |
+| `taunt` | 36 | once | |
+| `spawn` | 30 | once | |
+
 All motions run at 30 fps. `Play("attack")` plays any motion by name, and `HasMotion(name)` checks that a monster has
-one.
+one, so ask `HasMotion("guard")` before you play an extra motion on any monster.
 
 ## Events
 
 `MonsterEvents` sits on the monster's root:
 
-- **`onHit`** (UnityEvent): the attack's hit frame. Deal damage or spawn your projectile here.
-- **`onEnd`** (UnityEvent): the last frame of a one-shot motion (attack, damaged, death).
+- **`onHit`** (UnityEvent): the hit frame of an attack. Deal damage or spawn your projectile here.
+- **`onEnd`** (UnityEvent): the last frame of a one-shot motion (attacks, damaged, death, taunt, spawn).
 - **`Fired(eventName, stateName)`** (C# event): every event, with the motion it came from.
-- **`returnToIdle`**: when on, attack and damaged go back to idle by themselves. Death always stays on its last frame.
+- **`returnToIdle`**: when on, every one-shot motion except death goes back to idle by itself. Death always stays on its last frame.
 
 ## Facing and placement
 

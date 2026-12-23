@@ -2,9 +2,16 @@
 
 ## The editor screen is empty or does nothing
 
-The editor is a scene. Choose **Tools ▸ Pixel Monster Maker ▸ Open Editor**, then press **Play**: it runs in the Game
-view. The Open Editor and Open Game Sample items are greyed out during play mode, because a scene cannot be opened
-while the game runs. Stop play mode first.
+Close the window and choose **Tools ▸ Pixel Monster Maker ▸ Open Editor** again. If it stays empty, look in the Console
+for compile errors and fix those first. The editor does not need Play Mode.
+
+In version 1.0.0 the editor was a scene that ran in Play Mode. Update to 1.1.0 to get the window.
+
+## Updating from 1.0.0
+
+Import the new version over the old one. Monsters you saved in `Units/` stay, and open in the new editor. The old editor
+scene is no longer used: you can delete `Assets/PixelMonsterStudio/Scenes/` and
+`Assets/PixelMonsterStudio/Runtime/MonsterEditor.cs`.
 
 ## "The monster catalog is missing"
 
@@ -12,7 +19,7 @@ while the game runs. Stop play mode first.
 
 ## Compile errors about UnityEngine.UI or sprites after import
 
-Install **uGUI** and the **2D Sprite** package from the Package Manager. The editor screen uses uGUI.
+Install **uGUI** and the **2D Sprite** package from the Package Manager. The game sample uses uGUI.
 
 ## The monsters look blurry or flicker
 
@@ -26,7 +33,7 @@ Set the root's `localScale.x` to `-1`. Monsters face left by default.
 
 ## Can I recolour monsters or swap their parts?
 
-No. Each monster is one whole character pixelated from its own concept art, so recolouring the whole sprite would also
+No. Each monster is one whole character made from its own concept art, so recolouring the whole sprite would also
 recolour its eyes, teeth and weapon. To flash a monster when it is hit, tint its sprite renderers for a moment; see
 [Flashing a monster when it is hit](game.md#flashing-a-monster-when-it-is-hit).
 

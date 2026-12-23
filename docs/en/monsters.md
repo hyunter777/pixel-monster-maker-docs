@@ -1,25 +1,30 @@
 # The monsters
 
-Every monster is one whole character, pixelated from its own concept art and rigged on its own skeleton. Variety comes
+Every monster is one whole character, made from its own concept art with its own skeleton. Variety comes
 from many species, not from swapping parts.
 
 | Category | Monsters |
 |---|---|
 | Humanoid | 23 |
+| Action Humanoid | 8 |
 | Beast (four-legged) | 15 |
 | Insect (many-legged) | 6 |
 | Serpent (5 snakes and 9 snake-bodied nagas) | 14 |
 | Flying | 15 |
 | Blob | 15 |
 | Boss | 12 |
-| **Total** | **100** |
+| **Total** | **108** |
 
-All 100 have the same 5 motions (`idle`, `running`, `attack`, `damaged`, `death`) at 30 fps. See
+All 108 have the same 5 motions (`idle`, `running`, `attack`, `damaged`, `death`) at 30 fps. See
 [Motions](game.md#motions) for frame counts and events.
+
+The 8 **Action Humanoids** move in 3D before each frame is turned into pixels, so arms, legs and weapons keep their shape
+through big swings. They share one skeleton, their faces change with the motion, and they have 6 extra motions: `walk`,
+`attack2`, `attack3`, `guard`, `taunt` and `spawn`.
 
 ## Size classes
 
-Each monster has a size class: **Small** (6), **Medium** (82) or **Boss** (12). Monsters keep their real pixel size, so a
+Each monster has a size class: **Small** (6), **Medium** (90) or **Boss** (12). Monsters keep their real pixel size, so a
 boss is larger than a goblin at the same pixels per unit.
 
 ## Every monster and its id
@@ -53,6 +58,19 @@ Use the **id** with `MonsterBuilder.Create(catalog, id)` and `catalog.Find(id)`.
 | Shadow Wraith | `shadow_wraith` | Medium |
 | Lantern Reaper | `lantern_reaper` | Medium |
 | Frost Yeti | `frost_yeti` | Medium |
+
+### Action Humanoid (8)
+
+| Name | id | Size |
+|---|---|---|
+| Oni Berserker | `oni_berserker` | Medium |
+| Werewolf Ravager | `werewolf_ravager` | Medium |
+| Phantom Samurai | `phantom_samurai` | Medium |
+| Deep-Sea Fishman | `deepsea_fishman` | Medium |
+| Treant Guardian | `treant_guardian` | Medium |
+| Dark Elf Blade | `darkelf_blade` | Medium |
+| Pumpkin Knight | `pumpkin_knight` | Medium |
+| Plague Doctor | `plague_doctor` | Medium |
 
 ### Beast (15)
 
