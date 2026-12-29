@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="English manual for Pixel Monster Maker, 100 animated pixel-art monsters for Unity 6.">
+        <meta name="description" content="English manual for Pixel Monster Maker, 108 animated pixel-art monsters for Unity 6.">
       
       
       
@@ -697,6 +697,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#updating-from-100" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Updating from 1.0.0
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#the-monster-catalog-is-missing" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -905,6 +916,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#updating-from-100" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Updating from 1.0.0
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#the-monster-catalog-is-missing" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1022,13 +1044,17 @@
 
 <h1 id="faq-and-troubleshooting">FAQ and troubleshooting<a class="headerlink" href="#faq-and-troubleshooting" title="Permanent link">&para;</a></h1>
 <h2 id="the-editor-screen-is-empty-or-does-nothing">The editor screen is empty or does nothing<a class="headerlink" href="#the-editor-screen-is-empty-or-does-nothing" title="Permanent link">&para;</a></h2>
-<p>The editor is a scene. Choose <strong>Tools ▸ Pixel Monster Maker ▸ Open Editor</strong>, then press <strong>Play</strong>: it runs in the Game
-view. The Open Editor and Open Game Sample items are greyed out during play mode, because a scene cannot be opened
-while the game runs. Stop play mode first.</p>
+<p>Close the window and choose <strong>Tools ▸ Pixel Monster Maker ▸ Open Editor</strong> again. If it stays empty, look in the Console
+for compile errors and fix those first. The editor does not need Play Mode.</p>
+<p>In version 1.0.0 the editor was a scene that ran in Play Mode. Update to 1.1.0 to get the window.</p>
+<h2 id="updating-from-100">Updating from 1.0.0<a class="headerlink" href="#updating-from-100" title="Permanent link">&para;</a></h2>
+<p>Import the new version over the old one. Monsters you saved in <code>Units/</code> stay, and open in the new editor. The old editor
+scene is no longer used: you can delete <code>Assets/PixelMonsterStudio/Scenes/</code> and
+<code>Assets/PixelMonsterStudio/Runtime/MonsterEditor.cs</code>.</p>
 <h2 id="the-monster-catalog-is-missing">"The monster catalog is missing"<a class="headerlink" href="#the-monster-catalog-is-missing" title="Permanent link">&para;</a></h2>
 <p><code>Generated/MonsterCatalog.asset</code> was deleted or did not import. Reimport the Pixel Monster Maker package.</p>
 <h2 id="compile-errors-about-unityengineui-or-sprites-after-import">Compile errors about UnityEngine.UI or sprites after import<a class="headerlink" href="#compile-errors-about-unityengineui-or-sprites-after-import" title="Permanent link">&para;</a></h2>
-<p>Install <strong>uGUI</strong> and the <strong>2D Sprite</strong> package from the Package Manager. The editor screen uses uGUI.</p>
+<p>Install <strong>uGUI</strong> and the <strong>2D Sprite</strong> package from the Package Manager. The game sample uses uGUI.</p>
 <h2 id="the-monsters-look-blurry-or-flicker">The monsters look blurry or flicker<a class="headerlink" href="#the-monsters-look-blurry-or-flicker" title="Permanent link">&para;</a></h2>
 <ul>
 <li>Keep the sprites on <strong>Point</strong> filtering, <strong>no compression</strong> and <strong>no mipmaps</strong>. The package sets these on its own
@@ -1038,7 +1064,7 @@ while the game runs. Stop play mode first.</p>
 <h2 id="how-do-i-make-a-monster-face-right">How do I make a monster face right?<a class="headerlink" href="#how-do-i-make-a-monster-face-right" title="Permanent link">&para;</a></h2>
 <p>Set the root's <code>localScale.x</code> to <code>-1</code>. Monsters face left by default.</p>
 <h2 id="can-i-recolour-monsters-or-swap-their-parts">Can I recolour monsters or swap their parts?<a class="headerlink" href="#can-i-recolour-monsters-or-swap-their-parts" title="Permanent link">&para;</a></h2>
-<p>No. Each monster is one whole character pixelated from its own concept art, so recolouring the whole sprite would also
+<p>No. Each monster is one whole character made from its own concept art, so recolouring the whole sprite would also
 recolour its eyes, teeth and weapon. To flash a monster when it is hit, tint its sprite renderers for a moment; see
 <a href="../game/#flashing-a-monster-when-it-is-hit">Flashing a monster when it is hit</a>.</p>
 <h2 id="are-projectiles-or-effects-included">Are projectiles or effects included?<a class="headerlink" href="#are-projectiles-or-effects-included" title="Permanent link">&para;</a></h2>

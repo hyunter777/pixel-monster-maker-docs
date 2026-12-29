@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="English manual for Pixel Monster Maker, 100 animated pixel-art monsters for Unity 6.">
+        <meta name="description" content="English manual for Pixel Monster Maker, 108 animated pixel-art monsters for Unity 6.">
       
       
       
@@ -889,12 +889,14 @@
 
 
 <h1 id="the-editor-screen">The editor screen<a class="headerlink" href="#the-editor-screen" title="Permanent link">&para;</a></h1>
-<p>Choose <strong>Tools ▸ Pixel Monster Maker ▸ Open Editor</strong> and press <strong>Play</strong>. The editor is a scene that runs in the Game
-view, in the same layout as Pixel Legion Maker.</p>
+<p>Choose <strong>Tools ▸ Pixel Monster Maker ▸ Open Editor</strong>. The editor opens in its own window, in the same layout as
+Pixel Legion Maker. It works without Play Mode and does not touch your open scene.</p>
+<p>You can resize or dock the window. Text and buttons keep their size, and a small window scrolls.</p>
 <p><img alt="The editor screen" src="../assets/images/editor.png" /></p>
 <h2 id="picking-a-monster">Picking a monster<a class="headerlink" href="#picking-a-monster" title="Permanent link">&para;</a></h2>
 <ul>
-<li><strong>Categories (left):</strong> All monsters, Humanoid, Beast, Insect, Serpent, Flying, Blob and Boss, with a count for each.</li>
+<li><strong>Categories (left):</strong> All monsters, Humanoid, Action Humanoid, Beast, Insect, Serpent, Flying, Blob and
+  Boss, with a count for each.</li>
 <li><strong>Grid (right):</strong> click a card to open that monster.</li>
 <li><strong>Search:</strong> type part of a name to filter the grid.</li>
 <li><strong>Favourites:</strong> click the star on a card to add it; the star button next to the search box shows only favourites.</li>
@@ -907,7 +909,8 @@ view, in the same layout as Pixel Legion Maker.</p>
 <li><strong>−</strong> and <strong>+</strong> zoom out and in.</li>
 <li><strong>Background</strong> changes the backdrop, so you can check the monster on light and dark ground.</li>
 <li><strong>Flip</strong> turns the monster to face right. Monsters face left by default.</li>
-<li>The motion buttons play <strong>Idle</strong>, <strong>Run</strong>, <strong>Attack</strong>, <strong>Hit</strong> and <strong>Death</strong>.</li>
+<li>The motion buttons play <strong>Idle</strong>, <strong>Run</strong>, <strong>Attack</strong>, <strong>Hit</strong> and <strong>Death</strong>. Action Humanoids also have <strong>Walk</strong>,
+  <strong>Attack 2</strong>, <strong>Attack 3</strong>, <strong>Guard</strong>, <strong>Taunt</strong> and <strong>Spawn</strong>.</li>
 <li><strong>Pause</strong> and the timeline step through a motion frame by frame; the counter shows the frame and the frame count.</li>
 </ul>
 <p>Background, Flip and zoom change only the preview. They are not saved into the monster.</p>
@@ -915,13 +918,14 @@ view, in the same layout as Pixel Legion Maker.</p>
 <p>Type a name in the field next to the logo and press <strong>Save</strong>.</p>
 <ul>
 <li>The monster is saved as a prefab in <code>Assets/PixelMonsterStudio/Units/</code>, under the name you typed.</li>
+<li>If you close the window with a renamed monster that is not saved, Unity asks whether to save it.</li>
 <li>The saved prefab is a standalone copy, so your game can use it without the catalog.</li>
 <li><strong>Monsters</strong> (top bar) lists everything you saved. Open one to preview it again or export it.</li>
 </ul>
 <p>Saving is a handy way to keep the monsters your game uses together in one folder. The art and motions are the same as
 the monster in the catalog.</p>
 <h2 id="exporting">Exporting<a class="headerlink" href="#exporting" title="Permanent link">&para;</a></h2>
-<p>Press <strong>Export</strong> to write the open monster's frame sheet (PNG + JSON, all 5 motions) to <code>Exports/Monsters/</code> in the
+<p>Press <strong>Export</strong> to write the open monster's frame sheet (PNG + JSON, all its motions) to <code>Exports/Monsters/</code> in the
 project folder, outside <code>Assets/</code>. If the monster is not saved yet, Export saves it first.</p>
 <p>See <a href="../exporting/">Exporting and other engines</a> for the sheet format, bulk export and importing a sheet into another
 project.</p>

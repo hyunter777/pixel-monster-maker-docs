@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="English manual for Pixel Monster Maker, 100 animated pixel-art monsters for Unity 6.">
+        <meta name="description" content="English manual for Pixel Monster Maker, 108 animated pixel-art monsters for Unity 6.">
       
       
       
@@ -549,6 +549,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#action-humanoid-8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Action Humanoid (8)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#beast-15" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -923,6 +934,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#action-humanoid-8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Action Humanoid (8)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#beast-15" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1011,7 +1033,7 @@
 
 
 <h1 id="the-monsters">The monsters<a class="headerlink" href="#the-monsters" title="Permanent link">&para;</a></h1>
-<p>Every monster is one whole character, pixelated from its own concept art and rigged on its own skeleton. Variety comes
+<p>Every monster is one whole character, made from its own concept art with its own skeleton. Variety comes
 from many species, not from swapping parts.</p>
 <table>
 <thead>
@@ -1024,6 +1046,10 @@ from many species, not from swapping parts.</p>
 <tr>
 <td>Humanoid</td>
 <td>23</td>
+</tr>
+<tr>
+<td>Action Humanoid</td>
+<td>8</td>
 </tr>
 <tr>
 <td>Beast (four-legged)</td>
@@ -1051,14 +1077,17 @@ from many species, not from swapping parts.</p>
 </tr>
 <tr>
 <td><strong>Total</strong></td>
-<td><strong>100</strong></td>
+<td><strong>108</strong></td>
 </tr>
 </tbody>
 </table>
-<p>All 100 have the same 5 motions (<code>idle</code>, <code>running</code>, <code>attack</code>, <code>damaged</code>, <code>death</code>) at 30 fps. See
+<p>All 108 have the same 5 motions (<code>idle</code>, <code>running</code>, <code>attack</code>, <code>damaged</code>, <code>death</code>) at 30 fps. See
 <a href="../game/#motions">Motions</a> for frame counts and events.</p>
+<p>The 8 <strong>Action Humanoids</strong> move in 3D before each frame is turned into pixels, so arms, legs and weapons keep their shape
+through big swings. They share one skeleton, their faces change with the motion, and they have 6 extra motions: <code>walk</code>,
+<code>attack2</code>, <code>attack3</code>, <code>guard</code>, <code>taunt</code> and <code>spawn</code>.</p>
 <h2 id="size-classes">Size classes<a class="headerlink" href="#size-classes" title="Permanent link">&para;</a></h2>
-<p>Each monster has a size class: <strong>Small</strong> (6), <strong>Medium</strong> (82) or <strong>Boss</strong> (12). Monsters keep their real pixel size, so a
+<p>Each monster has a size class: <strong>Small</strong> (6), <strong>Medium</strong> (90) or <strong>Boss</strong> (12). Monsters keep their real pixel size, so a
 boss is larger than a goblin at the same pixels per unit.</p>
 <h2 id="every-monster-and-its-id">Every monster and its id<a class="headerlink" href="#every-monster-and-its-id" title="Permanent link">&para;</a></h2>
 <p>Use the <strong>id</strong> with <code>MonsterBuilder.Create(catalog, id)</code> and <code>catalog.Find(id)</code>.</p>
@@ -1185,6 +1214,58 @@ boss is larger than a goblin at the same pixels per unit.</p>
 <tr>
 <td>Frost Yeti</td>
 <td><code>frost_yeti</code></td>
+<td>Medium</td>
+</tr>
+</tbody>
+</table>
+<h3 id="action-humanoid-8">Action Humanoid (8)<a class="headerlink" href="#action-humanoid-8" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>id</th>
+<th>Size</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Oni Berserker</td>
+<td><code>oni_berserker</code></td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>Werewolf Ravager</td>
+<td><code>werewolf_ravager</code></td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>Phantom Samurai</td>
+<td><code>phantom_samurai</code></td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>Deep-Sea Fishman</td>
+<td><code>deepsea_fishman</code></td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>Treant Guardian</td>
+<td><code>treant_guardian</code></td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>Dark Elf Blade</td>
+<td><code>darkelf_blade</code></td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>Pumpkin Knight</td>
+<td><code>pumpkin_knight</code></td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>Plague Doctor</td>
+<td><code>plague_doctor</code></td>
 <td>Medium</td>
 </tr>
 </tbody>

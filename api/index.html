@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="English manual for Pixel Monster Maker, 100 animated pixel-art monsters for Unity 6.">
+        <meta name="description" content="English manual for Pixel Monster Maker, 108 animated pixel-art monsters for Unity 6.">
       
       
       
@@ -958,7 +958,7 @@
 <tbody>
 <tr>
 <td><code>species</code></td>
-<td><code>List&lt;Species&gt;</code>: all 100 monsters.</td>
+<td><code>List&lt;Species&gt;</code>: all 108 monsters.</td>
 </tr>
 <tr>
 <td><code>Find(string id)</code></td>
@@ -974,11 +974,15 @@
 </tr>
 <tr>
 <td><code>Categories</code></td>
-<td><code>"Humanoid", "Beast", "Insect", "Serpent", "Flying", "Blob", "Boss"</code>.</td>
+<td><code>"Humanoid", "Action Humanoid", "Beast", "Insect", "Serpent", "Flying", "Blob", "Boss"</code>.</td>
 </tr>
 <tr>
 <td><code>MotionNames</code></td>
-<td><code>"idle", "running", "attack", "damaged", "death"</code>.</td>
+<td><code>"idle", "running", "attack", "damaged", "death"</code>: every monster has these.</td>
+</tr>
+<tr>
+<td><code>ExtraMotionNames</code></td>
+<td><code>"walk", "attack2", "attack3", "guard", "taunt", "spawn"</code>: Action Humanoids only.</td>
 </tr>
 </tbody>
 </table>
@@ -1117,7 +1121,7 @@
 </tr>
 <tr>
 <td><code>returnToIdle</code></td>
-<td>Go back to idle after attack and damaged.</td>
+<td>Go back to idle after every one-shot motion except death.</td>
 </tr>
 <tr>
 <td><code>Hit</code>, <code>End</code></td>

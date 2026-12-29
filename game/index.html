@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="English manual for Pixel Monster Maker, 100 animated pixel-art monsters for Unity 6.">
+        <meta name="description" content="English manual for Pixel Monster Maker, 108 animated pixel-art monsters for Unity 6.">
       
       
       
@@ -956,7 +956,7 @@
 
 <h1 id="using-monsters-in-a-game">Using monsters in a game<a class="headerlink" href="#using-monsters-in-a-game" title="Permanent link">&para;</a></h1>
 <p>There are three ways to bring a monster into your game. They all give you the same monster: an Animator with the
-5 motions and a <code>MonsterEvents</code> component for the hit and end events.</p>
+motions and a <code>MonsterEvents</code> component for the hit and end events.</p>
 <table>
 <thead>
 <tr>
@@ -1009,7 +1009,7 @@ prefabs in <code>Assets/PixelMonsterStudio/Units/</code>. Drag one into the scen
 <li><code>MonsterBuilder.Create(catalog, id, parent)</code> creates a monster and plays <code>idle</code>. To remove it, destroy <code>Root</code>.</li>
 <li>Assign the catalog in the Inspector. Ids are listed in <a href="../monsters/">The monsters</a>.</li>
 <li><code>catalog.Find(id)</code> looks a monster up, <code>catalog.InCategory("Boss")</code> lists one category and <code>catalog.species</code> lists
-  all 100. Random encounters only need a random index into one of these lists.</li>
+  all 108. Random encounters only need a random index into one of these lists.</li>
 </ul>
 <h2 id="motions">Motions<a class="headerlink" href="#motions" title="Permanent link">&para;</a></h2>
 <table>
@@ -1054,15 +1054,64 @@ prefabs in <code>Assets/PixelMonsterStudio/Units/</code>. Drag one into the scen
 </tr>
 </tbody>
 </table>
+<p>The 8 Action Humanoids also have these:</p>
+<table>
+<thead>
+<tr>
+<th>Motion</th>
+<th>Frames</th>
+<th>Plays</th>
+<th>Event</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>walk</code></td>
+<td>24</td>
+<td>loop</td>
+<td></td>
+</tr>
+<tr>
+<td><code>attack2</code></td>
+<td>22</td>
+<td>once</td>
+<td><code>hit</code> at frame 8</td>
+</tr>
+<tr>
+<td><code>attack3</code></td>
+<td>30</td>
+<td>once</td>
+<td><code>hit</code> at frame 14</td>
+</tr>
+<tr>
+<td><code>guard</code></td>
+<td>24</td>
+<td>loop</td>
+<td></td>
+</tr>
+<tr>
+<td><code>taunt</code></td>
+<td>36</td>
+<td>once</td>
+<td></td>
+</tr>
+<tr>
+<td><code>spawn</code></td>
+<td>30</td>
+<td>once</td>
+<td></td>
+</tr>
+</tbody>
+</table>
 <p>All motions run at 30 fps. <code>Play("attack")</code> plays any motion by name, and <code>HasMotion(name)</code> checks that a monster has
-one.</p>
+one, so ask <code>HasMotion("guard")</code> before you play an extra motion on any monster.</p>
 <h2 id="events">Events<a class="headerlink" href="#events" title="Permanent link">&para;</a></h2>
 <p><code>MonsterEvents</code> sits on the monster's root:</p>
 <ul>
-<li><strong><code>onHit</code></strong> (UnityEvent): the attack's hit frame. Deal damage or spawn your projectile here.</li>
-<li><strong><code>onEnd</code></strong> (UnityEvent): the last frame of a one-shot motion (attack, damaged, death).</li>
+<li><strong><code>onHit</code></strong> (UnityEvent): the hit frame of an attack. Deal damage or spawn your projectile here.</li>
+<li><strong><code>onEnd</code></strong> (UnityEvent): the last frame of a one-shot motion (attacks, damaged, death, taunt, spawn).</li>
 <li><strong><code>Fired(eventName, stateName)</code></strong> (C# event): every event, with the motion it came from.</li>
-<li><strong><code>returnToIdle</code></strong>: when on, attack and damaged go back to idle by themselves. Death always stays on its last frame.</li>
+<li><strong><code>returnToIdle</code></strong>: when on, every one-shot motion except death goes back to idle by itself. Death always stays on its last frame.</li>
 </ul>
 <h2 id="facing-and-placement">Facing and placement<a class="headerlink" href="#facing-and-placement" title="Permanent link">&para;</a></h2>
 <ul>
